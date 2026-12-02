@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The NoteBook</title>
+    <meta name="author" content="Edgar Gabriel Severino Gaston">
+    <meta name="description" content="Our NoteBook">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/index.css" >
+    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/login.js"></script>
+    <script  src="scripts/signup.js" type="module"></script>
+    <script type="module" src="scripts/auth-guard.js"></script>
+
+</head>
+<body>
+    <header class="header-section">
+        
+    </header>
+    <main>
+        <div class="modal" id="auth-modal">
+            <div class="modal-content">
+
+                <button id="close-modal">×</button>
+
+                <div class="login-content">
+                    <h1>Login account</h1>
+                    <p>Welcome back, sweetie!</p>
+
+                    <form action="/register" method="post" id="login-form">
+
+                        <label for="email-login">Email</label>
+                        <input id="email-login" type="email" name="email-login" required>
+
+                        <label for="password-login">Password</label>
+                        <input type="password" id="password-login" name="password-login" required>
+
+                        <label for="showPassword" >Show password
+                            <input id="showPassword" type="checkbox">
+                        </label>
+                        
+
+                        <button type="submit" class="explore">Log in</button>
+                        <p id="error-message-login"></p>
+                    </form>
+                    <span>
+                        Don't have an account?
+                        <button type="button" id="signup-button" class="side-explore">Sign up</button>
+                    </span>
+
+                </div>
+                <div class="signup-content hidden">
+
+                    <h1>Create your account | The NoteBook</h1>
+                    <form id="signup-form">
+
+                        <label for="name-signup">Full name</label>
+                        <input type="text" id="name-signup" name="name-signup" required>
+
+                        <label for="email-signup">Email address</label>
+                        <input type="email" id="email-signup" name="email-signup" required>
+
+                        <label for="password-signup">Password</label>
+                        <input type="password" id="password-signup" name="password-signup" required>
+
+                        <label for="confirm-password-signup">Confirm password</label>
+                        <input type="password" id="confirm-password-signup" name="confirm-password-signup" required>
+
+                        <button type="submit" class="explore">Create account</button>
+
+                        <p id="error-message-signup"></p>
+
+                    </form>
+
+                    <span>Already have an account? <button type="button" id="back-to-login" class="side-explore">Login</button></span>
+
+                </div>
+            </div>
+        </div>
+        <img src="assets/images/hero-image.webp" alt="hero-image" class="hero-image">
+        <div class="main-text">
+            <p>Welcome to</p>
+            <h2>
+                The NoteBook
+            </h2>
+            <div class="icons">
+                <div class="line"></div>
+                <p class="dot">•</p>
+                <div class="line"></div>
+            </div>
+            <p>Every letter keeps a piece of us</p>
+            <button id="explore" class="explore"> Explore our letters →</button>
+        </div>
+    </main>
+    <section class="section">
+        <div class="section-top">
+            <h3>Our little world</h3>
+            <h2>More than just letters</h2>
+            <div class="icons">
+                <div class="line"></div>
+                <p class="dot">•</p>
+                <div class="line"></div>
+            </div>
+            <p>A private space where two hearts share their thoughts, memories and dreams.</p>
+
+        </div>
+        <div  class="section-bottom">
+            <div class="option-section" data-id="library">
+                <div class="image-grid">
+                    <img src="assets/icons/library.svg" alt="library-icon">
+                </div>
+                <h3>Our library</h3>
+                <p>All the letters, organized by date</p>
+            </div>
+
+            <div class="option-section" data-id="writer">
+                <div class="image-grid">
+                    <img src="assets/icons/write.svg" alt="library-icon">
+                </div>
+                <h3>Write a Letter</h3>
+                <p>Title, recipient and message</p>
+            </div>
+            <div class="option-section" data-id="favorites">
+                <div class="image-grid">
+                    <img src="assets/icons/library.svg" alt="library-icon">
+                </div>
+                <h3>Our memories</h3>
+                <p>Favorite letters and special moments.</p>
+            </div>
+
+
+            
+        </div>
+    </section>
+    <footer>
+        <div class="left-foot">
+            <img src="assets/images/note-logo.svg" alt="note-logo" class="note-logo">
+            <h3>The NoteBook</h3>
+        </div>
+        <div class="middle-foot">
+            <p>derechos de auotorevjdmvd lor</p>
+        </div>
+        <div class="right-foot">
+            <p>For us</p>
+        </div>
+    </footer>
+
+</body>
+</html>

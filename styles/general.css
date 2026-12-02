@@ -1,0 +1,369 @@
+
+*{
+   margin: 0;
+
+}
+:root{
+    --main-color: rgb(245, 239, 229);
+    --second-color: rgb(245, 229, 201);
+    --highlights: rgb(112, 44, 53);
+    --redlights: rgb(66, 26, 31);
+    --border: rgb(216, 195, 165);
+    --ink-color: rgb(41, 37, 34);
+    --p-color: rgb(68, 68, 66);
+    --surface-letter: rgb(255, 250, 243);
+    --white: rgb(225,225,225);
+
+      /* Typography */
+    @font-face{
+        font-family: 'Cormorant Garamond'; src: url("../assets/fonts/CormorantGaramond-Italic-VariableFont_wght.ttf");    
+    }
+    @font-face{
+        font-family: 'Great Vibes'; src: url("../assets/fonts/GreatVibes-Regular.ttf");
+    }
+
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Lora", serif;
+  --font-handwriting: "Great Vibes", cursive;
+    /*
+    Elemento	Tipografía
+    Logo	Cormorant Garamond
+    Título principal	Cormorant Garamond
+    Subtítulos	Cormorant Garamond
+    Navegación	Lora
+    Párrafos	Lora
+    Texto de cartas	Lora
+    Firmas	Great Vibes
+    Botones	Lora
+
+    */
+}
+
+#menu{
+    display: none;
+}
+h1{
+    font-family: var(--font-heading);
+    font-size: 20px;
+}
+ul{
+    list-style: none;
+}
+button{
+    cursor: pointer;
+}
+.navigation{
+    font-family: var(--font-body);
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    z-index: 6;
+    background-color:var(--main-color);
+
+}
+
+.login{
+    width: 70px
+}
+a{
+    text-decoration: none;
+    color: var(--p-color);
+}
+body{
+    position: relative;
+    background-color: var(--main-color);
+    font-family: var(--font-body);
+}
+main{
+    width: auto
+}
+.left-header{
+
+    width:60%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    padding-left: 10px;
+    column-gap: 5px;
+    
+}
+.right-header{
+
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 10px;
+    padding-right: 10px;
+    color: var(--highlights);
+
+}
+.right-header a{
+    cursor: pointer
+}
+
+
+.favorite-logo{
+    padding-top: 5px;
+    width: 10px;
+    height: 10px;
+}
+.note-logo{
+    padding-top: 5px;
+    width: 30px;
+    height: 40px;
+}
+main{
+    position: relative;
+    top: 50px;
+}
+
+/* Mobile navigation */
+@media screen and (max-width: 701px){
+    .left-header{
+        width: 30%
+    }
+    .right-header{
+        width: 70%
+    }
+
+}
+
+@media screen and (max-width: 530px) {
+
+    .navigation {
+        height: 50px;
+        display: grid;
+        grid-template-columns: 1fr 80px 60px;
+        align-items: center;
+
+    }
+
+    .left-header {
+        margin-top: -45px;
+        width: auto;
+        grid-column: 1;
+        display: flex;
+        align-items: center;
+        padding-left: 10px;
+    }
+
+    .left-header h1 {
+        
+        padding: 0;
+    }
+
+    .login {
+        margin-top: -45px;
+        grid-column: 2;
+        width: 70px;
+    }
+
+    #menu {
+        display: block;
+        grid-column: 3;
+
+        width: 50px;
+        height: 50px;
+
+        padding: 0;
+        border: none;
+        background: transparent;
+
+        color: var(--highlights);
+        font-size: 2rem;
+    }
+
+    #menu::before {
+        content: "≡";
+    }
+
+    #menu.show::before {
+        content: "X";
+        font-size: 15px;
+    }
+
+    .right-header {
+        display: none;
+        grid-column: 1 / 4;
+        width: 100%;
+    }
+
+    .navigation.show .right-header {
+        display: block;
+    }
+
+    .right-header ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+    }
+
+    .navigation li {
+        display: block;
+        width: 100%;
+    }
+
+    .navigation a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        text-align: center;
+    }
+}
+.right-header a{
+    text-decoration: none;
+}
+.right-header ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 30px;
+    width: 100%;
+}
+
+/* MODAL */
+
+.modal{
+
+    display: none;
+
+
+}
+
+.modal.show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 8;
+    position: fixed;
+    inset: 0;
+}
+
+.modal-content{
+    width: 90%;
+    background-color: var(--main-color);
+    max-width: 400px;
+    padding: 2px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+}
+.signup-content, .login-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    justify-content:  center;
+    padding:10px;
+    max-width: 400px;
+    width: 90%;
+    align-self: center;
+}
+span{
+    color: var(--p-color);
+    align-self: center;
+}
+.signup-content p, .login-content p{
+    align-self: center;
+}
+#login-form, #signup-form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2px;
+    height: 100%;
+    width: 100%
+}
+
+.signup-content {
+    display: block;
+}
+
+.login-content{
+    display: flex;
+}
+
+.hidden{
+    display: none;
+} 
+
+
+h3, h2, h1{
+    color: var(--highlights)
+}
+p {
+    color: var(--p-color);
+}
+.explore{
+    cursor: pointer;
+    color: var(--white);
+    background-color: var(--highlights);
+    border: none;
+    padding: 10px;
+    transition: background-color 0.15s;
+    border-radius: 5px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.side-explore{
+    cursor: pointer;
+    color: var(--highlights);
+    border: none;
+    background-color: transparent;
+    height: auto;
+    border: none;
+    font-weight: 600;
+}
+.explore:hover{
+    background-color: var(--redlights);
+}
+
+.line{
+    height: 1px;
+    background-color: var(--highlights);
+    width: 80px
+}
+.dot{
+    color: var(--highlights);
+}
+footer{
+    border: black 1px solid;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.left-foot{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    column-gap: 5px;
+}
+.middle-foot{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.right-foot{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    font-family: var(--font-handwriting)
+}

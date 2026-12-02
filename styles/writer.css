@@ -1,0 +1,73 @@
+
+.writer-container{
+ border: solid 1px green;
+}
+
+.writer-main{
+    display: grid;
+    border: 1px red solid;
+    grid-template-rows: 50px 1fr 50px;
+    width: 500px;
+    align-self: center;
+    justify-self: center;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin: 0;
+}
+.writer-intro{
+    grid-row: 1;
+
+}
+
+.writer-container{
+    grid-row: 2;
+}
+
+.writer-signature{
+    grid-row: 3;
+}
+
+.writer-container, .writer-intro, .writer-signature{
+    display: flex;
+    flex-direction: column;
+
+}
+.writer-intro, .writer-signature{
+     align-items: center;
+}
+.letter-details{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: start;
+    row-gap: 30px;
+
+}
+.letter-direction{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    column-gap: 3px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    width: 100%; 
+}
+.letter-content{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.letter-content textarea{
+
+    width: 100%;
+}
+.writer-actions{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.letter-form label{
+    padding-left: 5px;
+}

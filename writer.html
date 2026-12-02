@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>writter</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/writer.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/letter.js" type="module"></script>
+    <script type="module" src="scripts/re-sent.js"></script>
+    <script type="module" src="scripts/auth-guard.js"></script>
+</head>
+
+<body>
+    <header class="header-section">
+    </header>
+    <main class="writer-main">
+
+        <section class="writer-intro">
+            <h2>Write a Letter</h2>
+            <p>Some feelings deserve to be written.</p>
+        </section>
+
+        <section class="writer-container">
+
+            <form id="letter-form">
+
+                <div class="letter-details">
+
+                    <div class="form-group">
+                        <label for="letter-title">Letter title</label>
+                        <input
+                            type="text"
+                            id="letter-title"
+                            name="title"
+                            placeholder="A letter for you..."
+                            required
+                        >
+                    </div>
+                    <div class="letter-direction">
+                        <div class="form-group">
+                            <label for="recipient">To</label>
+                            <input
+                                type="text"
+                                id="recipient"
+                                name="recipient"
+                                placeholder="Recipient's name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="letter-date">Date</label>
+                            <input
+                                type="date"
+                                id="letter-date"
+                                name="date"
+                                required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="letter-content">
+
+                    <label for="letter-message">Your letter</label>
+
+                    <textarea
+                        id="letter-message"
+                        name="message"
+                        placeholder="Dear someone,&#10;&#10;Start writing your thoughts here..."
+                        rows="14"
+                        required
+                    ></textarea>
+
+                </div>
+                <label for="file">Add photo</label>
+
+                <div class="writer-actions">
+
+                    <button type="button" id="save-draft">
+                        Save Draft
+                    </button>
+
+                    <button type="submit" id="publish-letter">
+                        Publish Letter
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="writer-signature">
+            <p>With love,</p>
+        </section>
+
+    </main>
+    
+</body>
+</html>

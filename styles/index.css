@@ -1,0 +1,104 @@
+.hero-image{
+    position: relative;
+    z-index: 3;
+    height: 400px;
+    width: 100%;
+    margin-bottom: 10px;
+
+}
+.main-text{
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 3;
+    row-gap: 10px;
+
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.section-top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    padding-top: 10px;
+    row-gap: 20px;
+    text-align: center;
+    
+}
+.section{
+    margin-top:45px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 10px;
+    
+}
+
+
+.section-bottom{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    heii
+
+
+}
+
+.option-section{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    height: 100px;
+    padding: 10px;
+    width: 150px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.10s;
+}
+.icons{
+    display: flex;
+    flex-direction: row;
+    column-gap: 4px;
+    width: auto;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+
+.option-section h3{
+    color: var(--ink-color)
+}
+.option-section:hover{
+    transform: scaleY(1.03);
+}
+
+.option-section p{
+    font-size: 15px;
+}
+.image-grid{
+    width:  40px;
+    
+}
+.image-grid img{
+    width: 100%;
+
+}
